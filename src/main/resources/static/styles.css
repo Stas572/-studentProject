@@ -1,0 +1,108 @@
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    margin: 24px;
+    color: #111;
+    background: #f7f8fa;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 20px;
+    margin-bottom: 16px;
+    color: #222;
+}
+
+.entity-selector {
+    margin-bottom: 16px;
+}
+
+.entity-selector select {
+    padding: 6px;
+    border-radius: 6px;
+    border: 1px solid #d0d7dd;
+    background: #fff;
+}
+
+.toolbar {
+    background: #fff;
+    border: 1px solid #e6e9ef;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+}
+
+.toolbar input {
+    padding: 6px;
+    border: 1px solid #d0d7dd;
+    border-radius: 6px;
+    max-width: 150px;
+}
+
+button {
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: 1px solid #cfd8e3;
+    background: #fff;
+    cursor: pointer;
+    transition: background 0.1s;
+}
+
+button:hover {
+    background: #f0f2f5;
+}
+
+.report-buttons {
+    margin: 16px 0;
+    display: flex;
+    gap: 8px;
+}
+
+.form {
+    background: #fff;
+    border: 1px solid #e6e9ef;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+.form input {
+    padding: 6px;
+    border: 1px solid #d0d7dd;
+    border-radius: 6px;
+    margin-right: 8px;
+}
+
+.table table {
+    border-collapse: collapse;
+    width: 100%;
+    background: #fff;
+    border: 1px solid #eef2f6;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.table th,
+.table td {
+    border: 1px solid #eef2f6;
+    padding: 10px;
+    text-align: left;
+    font-size: 13px;
+}
+
+.table th {
+    background: #fbfcfe;
+    font-weight: 600;
+}
+
+.small {
+    font-size: 12px;
+    color: #61676b;
+}

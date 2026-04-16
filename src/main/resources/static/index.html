@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>students admin</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="container">
+  <h1>Управление студентами</h1>
+
+  <div class="entity-selector">
+    <label for="entity-select">Выбранная сущность:</label>
+    <select id="entity-select">
+      <option value="students">Студенты</option>
+      <option value="disciplines">Дисциплины</option>
+      <option value="teachers">Преподаватели</option>
+      <option value="grades">Оценки</option>
+    </select>
+  </div>
+
+  <!-- панель инструментов (заполняется динамически) -->
+  <div id="toolbar" class="toolbar"></div>
+
+  <!-- форма для создания/редактирования -->
+  <div id="form" class="form"></div>
+
+  <!-- три кнопки для запросиков-->
+  <div class="report-buttons">
+    <button id="btn-failing">📉 Должники</button>
+    <button id="btn-workload">👩‍🏫 Нагрузка преподавателей</button>
+    <button id="btn-averages">📊 Средняя успеваемость</button>
+  </div>
+
+  <!-- таблица с данными -->
+  <div id="table-container" class="table"></div>
+</div>
+
+<script src="/main.js"></script>
+</body>
+</html>
